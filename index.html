@@ -1,0 +1,1061 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Gym Diet Dwarka | Healthy Nutrition Café</title>
+  <meta name="description" content="The Gym Diet Dwarka is a healthy nutrition café serving protein-rich meals, salads, shakes, healthy beverages and balanced diet food inside FitLean Fitness, Sector 17, Dwarka, New Delhi." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet" />
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background-color: #131313;
+      color: #e2e2e2;
+      font-family: 'Inter', sans-serif;
+    }
+
+    a { text-decoration: none; color: inherit; }
+
+    img { display: block; max-width: 100%; }
+
+    /* ---- Material Symbols ---- */
+    .material-symbols-outlined {
+      font-family: 'Material Symbols Outlined';
+      font-weight: normal;
+      font-style: normal;
+      font-size: 24px;
+      line-height: 1;
+      letter-spacing: normal;
+      text-transform: none;
+      display: inline-block;
+      white-space: nowrap;
+      word-wrap: normal;
+      direction: ltr;
+      -webkit-font-smoothing: antialiased;
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .icon-filled { font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+
+    /* ---- Layout helpers ---- */
+    .container {
+      width: 100%;
+      max-width: 1280px;
+      margin-left: auto;
+      margin-right: auto;
+      padding-left: 1rem;
+      padding-right: 1rem;
+    }
+    @media (min-width: 768px) {
+      .container { padding-left: 5rem; padding-right: 5rem; }
+    }
+
+    /* ---- Glass card ---- */
+    .glass-card {
+      background: rgba(255,255,255,0.05);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255,255,255,0.10);
+    }
+
+    /* ---- Text glow ---- */
+    .text-glow-orange { text-shadow: 0 0 15px rgba(255,140,0,0.4); }
+
+    /* ---- Fade-in ---- */
+    .fade-in-section {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: opacity 1s ease, transform 1s ease;
+    }
+    .fade-in-section.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ======================================================
+       HEADER
+    ====================================================== */
+    .site-header {
+      background: rgba(19,19,19,0.80);
+      backdrop-filter: blur(20px);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      border-bottom: 1px solid rgba(255,255,255,0.10);
+      box-shadow: 0 4px 24px rgba(0,0,0,0.4);
+    }
+    .header-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 1rem;
+    }
+    @media (min-width: 768px) {
+      .header-inner { padding: 1rem 5rem; }
+    }
+    .header-brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+    .header-logo-wrap {
+      width: 48px; height: 48px;
+      background: #fff;
+      border-radius: 9999px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 4px;
+      flex-shrink: 0;
+    }
+    .header-logo-wrap img { width: 100%; height: 100%; object-fit: contain; }
+    .header-brand-name {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 20px;
+      text-transform: uppercase;
+      letter-spacing: -0.03em;
+      color: #ff8c00;
+      display: none;
+    }
+    @media (min-width: 576px) { .header-brand-name { display: block; } }
+
+    .site-nav {
+      display: none;
+      gap: 2rem;
+    }
+    @media (min-width: 768px) { .site-nav { display: flex; } }
+    .site-nav a {
+      font-family: 'Inter', sans-serif;
+      font-weight: 700;
+      font-size: 12px;
+      letter-spacing: 0.10em;
+      text-transform: uppercase;
+      color: #ddc1ae;
+      padding-bottom: 4px;
+      border-bottom: 2px solid transparent;
+      transition: color 0.2s, border-color 0.2s;
+    }
+    .site-nav a:hover { color: #ffb77d; }
+    .site-nav a.active { color: #ff8c00; border-bottom-color: #ff8c00; }
+
+    .btn-order {
+      padding: 0.5rem 1.5rem;
+      border-radius: 9999px;
+      background: #ff8c00;
+      color: #2f1500;
+      font-family: 'Inter', sans-serif;
+      font-weight: 700;
+      font-size: 12px;
+      letter-spacing: 0.10em;
+      text-transform: uppercase;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.2s;
+    }
+    .btn-order:hover { transform: scale(1.05); }
+    .btn-order:active { transform: scale(0.95); }
+
+    /* ======================================================
+       HERO
+    ====================================================== */
+    .hero {
+      position: relative;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      min-height: 600px;
+      padding: 0.5rem 0;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+    }
+    .hero-bg-img {
+      width: 100%; height: 100%;
+      background-size: cover;
+      background-position: center;
+      opacity: 0.4;
+    }
+    .hero-bg-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, #131313 0%, rgba(19,19,19,0.6) 50%, transparent 100%);
+    }
+    .hero-inner {
+      position: relative;
+      z-index: 10;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 3rem;
+      align-items: center;
+      padding: 4rem 1rem;
+    }
+    @media (min-width: 768px) {
+      .hero-inner {
+        grid-template-columns: 1fr 1fr;
+        padding: 4rem 5rem;
+      }
+    }
+    .hero-content { display: flex; flex-direction: column; gap: 2rem; }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.5rem 1rem;
+      border-radius: 9999px;
+      border: 1px solid rgba(76,227,70,0.2);
+      background: rgba(255,255,255,0.05);
+      backdrop-filter: blur(12px);
+      width: fit-content;
+    }
+    .hero-badge .material-symbols-outlined { font-size: 18px; color: #4ce346; }
+    .hero-badge-text {
+      font-family: 'Inter', sans-serif;
+      font-weight: 700;
+      font-size: 12px;
+      letter-spacing: 0.10em;
+      text-transform: uppercase;
+      color: #4ce346;
+    }
+
+    .hero-title {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 52px;
+      line-height: 0.95;
+      text-transform: uppercase;
+      letter-spacing: -0.03em;
+      color: #fff;
+    }
+    @media (min-width: 768px) { .hero-title { font-size: 80px; } }
+    .hero-title-accent { color: #ff8c00; }
+
+    .hero-sub {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 600;
+      font-size: 24px;
+      line-height: 1.2;
+      color: #ddc1ae;
+      max-width: 480px;
+    }
+
+    .hero-ctas { display: flex; flex-wrap: wrap; gap: 1rem; padding-top: 1rem; }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 1rem 2rem;
+      border-radius: 0.75rem;
+      background: #ff8c00;
+      color: #2f1500;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 600;
+      font-size: 24px;
+      transition: transform 0.2s;
+      border: none;
+      cursor: pointer;
+    }
+    .btn-primary:hover { transform: scale(1.05); }
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 1rem 2rem;
+      border-radius: 0.75rem;
+      border: 1px solid rgba(255,255,255,0.20);
+      color: #fff;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 600;
+      font-size: 24px;
+      transition: background 0.2s;
+    }
+    .btn-secondary:hover { background: rgba(255,255,255,0.10); }
+
+    .hero-img-wrap {
+      display: none;
+      position: relative;
+    }
+    @media (min-width: 768px) { .hero-img-wrap { display: block; } }
+    .hero-img-card {
+      position: relative;
+      z-index: 10;
+      transform: translateX(1rem) rotate(3deg);
+      transition: transform 0.5s ease;
+    }
+    .hero-img-card:hover { transform: translateX(1rem) rotate(0deg); }
+    .hero-img-card img {
+      border-radius: 2rem;
+      box-shadow: 0 25px 60px rgba(0,0,0,0.6);
+      border: 4px solid rgba(255,255,255,0.05);
+      width: 100%;
+    }
+    .hero-glow-orange {
+      position: absolute; top: -3rem; right: -3rem;
+      width: 16rem; height: 16rem;
+      background: rgba(255,140,0,0.20);
+      filter: blur(100px);
+      border-radius: 9999px;
+      pointer-events: none;
+    }
+    .hero-glow-green {
+      position: absolute; bottom: -3rem; left: -3rem;
+      width: 16rem; height: 16rem;
+      background: rgba(76,227,70,0.20);
+      filter: blur(100px);
+      border-radius: 9999px;
+      pointer-events: none;
+    }
+
+    /* ======================================================
+       ABOUT
+    ====================================================== */
+    .about-section {
+      background: #0e0e0e;
+      padding: 5rem 0;
+    }
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 5rem;
+      align-items: center;
+    }
+    @media (min-width: 768px) { .about-grid { grid-template-columns: 1fr 1fr; } }
+
+    .section-label {
+      font-family: 'Inter', sans-serif;
+      font-weight: 700;
+      font-size: 12px;
+      letter-spacing: 0.10em;
+      text-transform: uppercase;
+      color: #ff8c00;
+      margin-bottom: 1rem;
+    }
+    .section-title {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 48px;
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+      color: #fff;
+      margin-bottom: 1.5rem;
+    }
+    .accent-green { color: #4ce346; }
+    .accent-orange { color: #ff8c00; }
+
+    .about-body { display: flex; flex-direction: column; gap: 1rem; color: #ddc1ae; font-size: 18px; line-height: 1.6; }
+    .about-body strong { color: #fff; }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+      margin-top: 3rem;
+    }
+    .stat-card {
+      padding: 1.5rem;
+      border-radius: 1rem;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.10);
+    }
+    .stat-value {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 48px;
+      line-height: 1.1;
+      display: block;
+      margin-bottom: 0.5rem;
+    }
+    .stat-label {
+      font-family: 'Inter', sans-serif;
+      font-weight: 700;
+      font-size: 12px;
+      letter-spacing: 0.10em;
+      text-transform: uppercase;
+      color: #ddc1ae;
+    }
+
+    .about-img-wrap { position: relative; }
+    .about-img-wrap .img-container {
+      overflow: hidden;
+      border-radius: 2.5rem;
+      border: 1px solid rgba(255,255,255,0.10);
+      aspect-ratio: 1/1;
+    }
+    .about-img-wrap .img-container img {
+      width: 100%; height: 100%; object-fit: cover;
+      transition: transform 0.7s ease;
+    }
+    .about-img-wrap:hover .img-container img { transform: scale(1.10); }
+
+    .testimonial-card {
+      position: absolute;
+      bottom: -2rem; left: -2rem;
+      padding: 2rem;
+      background: rgba(255,255,255,0.05);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255,140,0,0.20);
+      border-radius: 1rem;
+      max-width: 280px;
+      z-index: 10;
+    }
+    .testimonial-card p { font-size: 16px; line-height: 1.6; color: #fff; font-style: italic; }
+    .testimonial-author { display: flex; align-items: center; gap: 0.5rem; margin-top: 1rem; }
+    .testimonial-avatar { width: 2rem; height: 2rem; border-radius: 9999px; background: #ff8c00; }
+    .testimonial-name {
+      font-family: 'Inter', sans-serif; font-weight: 700;
+      font-size: 12px; letter-spacing: 0.10em;
+      text-transform: uppercase; color: #ff8c00;
+    }
+
+    /* ======================================================
+       MENU
+    ====================================================== */
+    .menu-section { padding: 5rem 0; }
+    .menu-header { text-align: center; margin-bottom: 2.5rem; }
+    .menu-header .section-label { color: #4ce346; display: block; }
+    .menu-header p { color: #ddc1ae; font-size: 18px; line-height: 1.6; max-width: 640px; margin: 0 auto; }
+
+    .menu-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+    @media (min-width: 768px) {
+      .menu-grid { grid-template-columns: repeat(4, 1fr); }
+    }
+
+    .menu-card {
+      position: relative;
+      overflow: hidden;
+      border-radius: 1.5rem;
+      background: #2a2a2a;
+      height: 256px;
+      cursor: pointer;
+    }
+    @media (min-width: 768px) { .menu-card { height: 320px; } }
+    @media (min-width: 768px) { .menu-card.span-2 { grid-column: span 2; } }
+
+    .menu-card img {
+      position: absolute;
+      inset: 0;
+      width: 100%; height: 100%;
+      object-fit: cover;
+      opacity: 0.7;
+      transition: transform 0.5s ease;
+    }
+    .menu-card:hover img { transform: scale(1.10); }
+    .menu-card-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(0,0,0,0.90) 0%, transparent 60%);
+    }
+    .menu-card-content {
+      position: absolute;
+      bottom: 1.5rem; left: 1.5rem; right: 1.5rem;
+    }
+    .menu-card-icon {
+      width: 2.5rem; height: 2.5rem;
+      border-radius: 9999px;
+      display: flex; align-items: center; justify-content: center;
+      margin-bottom: 0.75rem;
+      transition: transform 0.2s;
+    }
+    .menu-card:hover .menu-card-icon { transform: scale(1.10); }
+    .menu-card-icon .material-symbols-outlined { font-size: 20px; color: #131313; }
+    .menu-card h4 {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 24px;
+      line-height: 1.1;
+      color: #fff;
+    }
+
+    .btn-full-menu {
+      display: block;
+      margin: 3rem auto 0;
+      background: #353535;
+      color: #fff;
+      padding: 1rem 2.5rem;
+      border-radius: 0.75rem;
+      border: 1px solid rgba(255,255,255,0.10);
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 600;
+      font-size: 24px;
+      cursor: pointer;
+      transition: background 0.2s;
+      width: fit-content;
+    }
+    .btn-full-menu:hover { background: rgba(255,255,255,0.05); }
+
+    /* ======================================================
+       WHY SECTION
+    ====================================================== */
+    .why-section {
+      background: #0e0e0e;
+      border-top: 1px solid rgba(255,255,255,0.05);
+      border-bottom: 1px solid rgba(255,255,255,0.05);
+      padding: 5rem 0;
+    }
+    .why-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2.5rem;
+    }
+    @media (min-width: 768px) { .why-grid { grid-template-columns: repeat(3, 1fr); } }
+    .why-card { display: flex; flex-direction: column; gap: 1rem; }
+    .why-icon {
+      width: 4rem; height: 4rem;
+      border-radius: 1rem;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .why-icon .material-symbols-outlined { font-size: 32px; }
+    .why-card h4 {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 600;
+      font-size: 24px;
+      line-height: 1.2;
+      color: #fff;
+    }
+    .why-card p { color: #ddc1ae; font-size: 16px; line-height: 1.6; }
+
+    /* ======================================================
+       LOCATION
+    ====================================================== */
+    .location-section { padding: 5rem 0; }
+    .location-card {
+      background: rgba(255,255,255,0.05);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255,255,255,0.10);
+      border-radius: 3rem;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 1fr;
+    }
+    @media (min-width: 768px) { .location-card { grid-template-columns: 1fr 1fr; } }
+
+    .location-info { padding: 2.5rem; display: flex; flex-direction: column; gap: 2.5rem; }
+    @media (min-width: 768px) { .location-info { padding: 5rem; } }
+
+    .location-detail { display: flex; gap: 1.5rem; align-items: flex-start; }
+    .location-detail .material-symbols-outlined { font-size: 28px; flex-shrink: 0; margin-top: 2px; }
+    .location-detail h5 {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 600;
+      font-size: 24px;
+      color: #fff;
+      margin-bottom: 0.25rem;
+    }
+    .location-detail p, .location-detail a { color: #ddc1ae; font-size: 18px; line-height: 1.6; }
+    .location-detail a:hover { color: #ff8c00; }
+
+    .btn-directions {
+      display: block;
+      text-align: center;
+      background: #ff8c00;
+      color: #2f1500;
+      padding: 1.25rem;
+      border-radius: 1rem;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 16px;
+      letter-spacing: 0.10em;
+      text-transform: uppercase;
+      transition: opacity 0.2s;
+    }
+    .btn-directions:hover { opacity: 0.90; }
+
+    .location-map {
+      height: 320px;
+      overflow: hidden;
+      border-top: 1px solid rgba(255,255,255,0.05);
+    }
+    @media (min-width: 768px) {
+      .location-map {
+        height: auto;
+        min-height: 420px;
+        border-top: none;
+        border-left: 1px solid rgba(255,255,255,0.05);
+      }
+    }
+    .location-map iframe {
+      width: 100%; height: 100%;
+      border: none;
+      min-height: 420px;
+      filter: invert(90%) hue-rotate(180deg);
+    }
+
+    /* ======================================================
+       FOOTER
+    ====================================================== */
+    .site-footer {
+      background: #0e0e0e;
+      border-top: 1px solid rgba(255,255,255,0.05);
+      padding: 4rem 0;
+    }
+    .footer-inner {
+      display: flex;
+      flex-direction: column;
+      gap: 3rem;
+    }
+    @media (min-width: 768px) {
+      .footer-inner {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 0;
+      }
+    }
+    .footer-brand { display: flex; flex-direction: column; gap: 1.5rem; max-width: 360px; }
+    .footer-brand-logo { display: flex; align-items: center; gap: 1rem; }
+    .footer-logo-wrap {
+      width: 40px; height: 40px;
+      background: #fff;
+      border-radius: 9999px;
+      padding: 4px;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+    .footer-logo-wrap img { width: 100%; height: 100%; object-fit: contain; }
+    .footer-brand-name {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 20px;
+      text-transform: uppercase;
+      color: #ff8c00;
+    }
+    .footer-brand p { color: #ddc1ae; font-size: 16px; line-height: 1.6; }
+
+    .footer-nav {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem 3rem;
+    }
+    .footer-nav a {
+      font-family: 'Inter', sans-serif;
+      font-weight: 700;
+      font-size: 12px;
+      letter-spacing: 0.10em;
+      text-transform: uppercase;
+      color: #ddc1ae;
+      transition: color 0.2s;
+    }
+    .footer-nav a:hover { color: #4ce346; }
+
+    .footer-social { display: flex; gap: 1rem; }
+    .social-btn {
+      width: 48px; height: 48px;
+      border-radius: 0.75rem;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.10);
+      display: flex; align-items: center; justify-content: center;
+      transition: background 0.2s;
+      color: #fff;
+    }
+    .social-btn:hover { background: rgba(255,140,0,0.20); }
+
+    .footer-bottom {
+      margin-top: 4rem;
+      padding-top: 2rem;
+      border-top: 1px solid rgba(255,255,255,0.05);
+    }
+    .footer-bottom p {
+      font-family: 'Inter', sans-serif;
+      font-weight: 700;
+      font-size: 12px;
+      letter-spacing: 0.10em;
+      text-transform: uppercase;
+      color: #ddc1ae;
+    }
+
+    /* ======================================================
+       FAB (mobile)
+    ====================================================== */
+    .fab {
+      position: fixed;
+      bottom: 2rem; right: 2rem;
+      z-index: 50;
+      width: 64px; height: 64px;
+      border-radius: 9999px;
+      background: #ff8c00;
+      color: #2f1500;
+      border: none;
+      cursor: pointer;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 8px 32px rgba(255,140,0,0.4);
+      transition: transform 0.2s;
+    }
+    .fab:hover { transform: scale(1.10); }
+    .fab:active { transform: scale(0.95); }
+    .fab .material-symbols-outlined { font-size: 30px; }
+    @media (min-width: 768px) { .fab { display: none; } }
+  </style>
+</head>
+<body>
+
+  <!-- ============================================================
+       HEADER
+  ============================================================ -->
+  <header class="site-header">
+    <div class="header-inner container" style="max-width:1280px;margin:0 auto;">
+      <div class="header-brand">
+        <div class="header-logo-wrap">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwN894yItHk5NXbbg7xmQNG3ASCaK6Y3itGXIKFgtYU2fgze7eKeh4tAkvy54ZOADT3y-0SeZurlsIxzJIULhw2t5oN6T6ZWL3E1vkG9A35DltfQLDksm81bxew3Ash56bc36zvC_quNBprwJdHdWlMfv9Aom_znFReh1FlSkdsTkBGck1iUSwAIJ5CkFrMSuHBRsml405eAHnpy4spu1zFzbsS6mjy3i7LovDidq1rsYp-j8wxZAVPWkv4i1xQzF1eFEin81ewpKP" alt="The Gym Diet Dwarka Logo" />
+        </div>
+        <span class="header-brand-name">GYM DIET DWARKA</span>
+      </div>
+
+      <nav class="site-nav" id="siteNav">
+        <a href="#home" class="active" onclick="setActiveNav(this)">Home</a>
+        <a href="#menu" onclick="setActiveNav(this)">Menu</a>
+        <a href="#about" onclick="setActiveNav(this)">About</a>
+        <a href="#location" onclick="setActiveNav(this)">Location</a>
+        <a href="#contact" onclick="setActiveNav(this)">Contact</a>
+      </nav>
+
+      <a href="https://order.tmbill.com/outlet/9439947669717" class="btn-order">Order Now</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============================================================
+         HERO
+    ============================================================ -->
+    <section class="hero fade-in-section" id="home">
+      <div class="hero-bg">
+        <div class="hero-bg-img" style="background-image:url('https://lh3.googleusercontent.com/aida-public/AB6AXuDwdUXvMZjEluVeZ-zSrJLgvil9VvTFM1AbUYTeyH6iA7_ZEpyz1NCDYqRnL8cBu8mbV085zi_Yu04drAtMZtRaRUoXS6jIQj4XpIOI5Tl-oCyq2JFRKSlr9US552giV3o1UxOFFoKfiTkgDe7eYaPB5BvS1u8yH8P3zdaudNDxjzG9w5on4simBD8swy1uav7Ct1wUfvCQDVq7u9KFpem01vxFy9JVbNQuyOG8bzm3QyNNsb0Mt7pzhiNFbZAvMFo4JuSL7vkzR_C3')"></div>
+        <div class="hero-bg-overlay"></div>
+      </div>
+
+      <div class="hero-inner container" style="max-width:1280px;margin:0 auto;width:100%;">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="material-symbols-outlined icon-filled">bolt</span>
+            <span class="hero-badge-text">Elite Performance Nutrition</span>
+          </div>
+
+          <h1 class="hero-title">
+            THE <span class="hero-title-accent text-glow-orange">GYM DIET</span><br />DWARKA
+          </h1>
+
+          <p class="hero-sub">
+            Premium healthy nutrition café serving high-protein meals and balanced diets for the modern athlete.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="#menu" class="btn-primary">
+              View Menu
+              <span class="material-symbols-outlined">restaurant_menu</span>
+            </a>
+            <a href="#location" class="btn-secondary">
+              Visit Us
+              <span class="material-symbols-outlined">near_me</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-img-wrap">
+          <div class="hero-img-card">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnatyO_lAv30WL4RO_6P6PaNK2tZtSOtpZFRR2SRd7529OeYH7GwAiWqvfDfQkA0mggJPR4pE9eYhBQpI59sT_2buxmIXIUZXlTQ1MpBc-P7q18N9W79j8GCkDGhm8-EQLD71Wh7TR_LIxcChdxgW3lX888dDjAAVyjcslDyLqeWGsrdmwalmU4dmBubmBVhqcdxqiSITTMP-t068OnVVG0DnB0vYAlAV077nL_LcGpmQcozfiqXmBgOEwGEF0PhZIvYWx94ivV0gM" alt="Gym Diet Dwarka Signature Meal" />
+          </div>
+          <div class="hero-glow-orange"></div>
+          <div class="hero-glow-green"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         ABOUT
+    ============================================================ -->
+    <section class="about-section fade-in-section" id="about">
+      <div class="container" style="max-width:1280px;margin:0 auto;">
+        <div class="about-grid">
+          <div>
+            <p class="section-label">Location Matters</p>
+            <h2 class="section-title">
+              Fuel Your Workout<br />
+              Inside <span class="accent-green">FitLean Fitness</span>
+            </h2>
+            <div class="about-body">
+              <p>
+                Located in the heart of Sector 17, Dwarka,
+                <strong>The Gym Diet Dwarka</strong> is more than just a
+                café—it's your ultimate nutrition partner. We specialize in crafting meals that
+                complement your training, ensuring every calorie counts toward your goals.
+              </p>
+              <p>
+                From High Protein chicken meals to specialized Veg Protein salads, we use only the
+                freshest ingredients prepared daily in a hygienic environment.
+              </p>
+            </div>
+            <div class="stats-grid">
+              <div class="stat-card">
+                <span class="stat-value accent-orange">100%</span>
+                <span class="stat-label">Clean Ingredients</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-value accent-green">50+</span>
+                <span class="stat-label">Daily Macros Tracked</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-img-wrap">
+            <div class="img-container">
+              <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqSMmaQweYNEA-TXqXT-7iblTOSDMaMTMc5sE6ZXnWkSoo08t65ggm3T2Pj6Xe3Rjrlw_Hlz-AApR29vv8vCtGoR8nV8bnC--RD8ZCUofttaL9Qd49ePsRNkJSUgIRVtxHGegSIa6TEhbsb5iIx7uFBEeVpDLb1KvL9sVhZuuqmdyNKfTxpc5pz1HagSqXYQlQtNCwgxoBVQ0Z2Oz6S2XL25Hoigp48JQEChXIfsFc7RkYxkUYqd9RkGZBIbVGGQ2yimvddtnAqL5b" alt="Fresh healthy paneer salad" />
+            </div>
+            <div class="testimonial-card">
+              <p>"The best nutrition cafe in Sector 17 Dwarka. My post-workout shake is essential."</p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar"></div>
+                <span class="testimonial-name">FitLean Member</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         MENU
+    ============================================================ -->
+    <section class="menu-section fade-in-section" id="menu">
+      <div class="container" style="max-width:1280px;margin:0 auto;">
+        <div class="menu-header">
+          <span class="section-label">Our Menu</span>
+          <h2 class="section-title" style="margin-bottom:1rem;">Eat Fit, Stay Fit.</h2>
+          <p>Discover a world of clean eating at The Gym Diet Dwarka, where every dish is macro-balanced for your performance.</p>
+        </div>
+
+        <div class="menu-grid">
+          <!-- Performance Meals -->
+          <div class="menu-card">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOJw2e0IDNuoYw0PQcj1ahccxzZ_2RwFb81Ie8-20rd7xEAO9ahqQVe_e9ZQ1DB24nt4cEaUVXy9Q68oas_s9VNBnXJxe5jvmsDgYHzcv2t8mU_3bSWOp8HCTPRGDywNqxr0wBLcDGXL85kgw0kyrDavtaKDjNIgCS-J5CsV0W08X6sAMOkJHXqzJdHlc--eoIQ-esJeOQwtHhOqKOL8ut1Cr6uX6UTsa3EDAEYFD02C1XV0_sd36N7cQiXwJf3A7Jqzdd8iuv6W4i" alt="Performance Meals" />
+            <div class="menu-card-overlay"></div>
+            <div class="menu-card-content">
+              <div class="menu-card-icon" style="background:#ff8c00;">
+                <span class="material-symbols-outlined icon-filled">fitness_center</span>
+              </div>
+              <h4>Performance Meals</h4>
+            </div>
+          </div>
+
+          <!-- Veg Protein -->
+          <div class="menu-card">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqSMmaQweYNEA-TXqXT-7iblTOSDMaMTMc5sE6ZXnWkSoo08t65ggm3T2Pj6Xe3Rjrlw_Hlz-AApR29vv8vCtGoR8nV8bnC--RD8ZCUofttaL9Qd49ePsRNkJSUgIRVtxHGegSIa6TEhbsb5iIx7uFBEeVpDLb1KvL9sVhZuuqmdyNKfTxpc5pz1HagSqXYQlQtNCwgxoBVQ0Z2Oz6S2XL25Hoigp48JQEChXIfsFc7RkYxkUYqd9RkGZBIbVGGQ2yimvddtnAqL5b" alt="Veg Protein" />
+            <div class="menu-card-overlay"></div>
+            <div class="menu-card-content">
+              <div class="menu-card-icon" style="background:#4ce346;">
+                <span class="material-symbols-outlined icon-filled">eco</span>
+              </div>
+              <h4>Veg Protein</h4>
+            </div>
+          </div>
+
+          <!-- Signature Chicken Meals (span 2) -->
+          <div class="menu-card span-2">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCB_2GedGhIboXLFX5lRhoiCofHBA_RYurAHkVeZY2kHpc0xals3SnYc3UJOLjs1TuDs5nvOmiNu8eU0CIj2Bs8lOS7zEtyIx0foHqnoL63ydR1VvZ4fCju7fYndKA584FebO47Cmyx73y6OIDEFfI4mgjjImndEYPwb7MvIywh-pP1IqVQTE5Xcwoa7inBKJb3HZmC-LeTuFqU-BN-JxDVjhlCoDWdPr0bvxeoG5jIx3-fZ5Ux62HVSj5DgDBLasaKnJsrnoB0YZjH" alt="Signature Chicken Meals" />
+            <div class="menu-card-overlay"></div>
+            <div class="menu-card-content">
+              <div class="menu-card-icon" style="background:#ff8c00;">
+                <span class="material-symbols-outlined icon-filled">restaurant</span>
+              </div>
+              <h4>Signature Chicken Meals</h4>
+            </div>
+          </div>
+
+          <!-- Protein Shakes -->
+          <div class="menu-card">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6NPF0JNH0PRzPp8ZjPpMY2WcMNWvvi8pxtseNIa0qFl7g67jOOu8OUJdXjU_X9YL6kNQIb-gOmLmHudZE4o6Hyuw2BYgA49kyRT0a59S5aVvYXsqGjmv0NO4pOmPuaYSdoF9hvnjNkAvmRufGFJRx07tcsxC8Lb628Z5ib2mJcjvDNAv5BI-11y9F66g7ndfXp5nMfSyhP_2ZnkDlVFehU3j6PQLCFouasUACuHPi5v_10lncXzLdw0UEDUwMxwGFFio-MeN3s8pb" alt="Protein Shakes" />
+            <div class="menu-card-overlay"></div>
+            <div class="menu-card-content">
+              <h4>Protein Shakes</h4>
+            </div>
+          </div>
+
+          <!-- Fresh Juices -->
+          <div class="menu-card">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlIgGLDQN8qnF44ev7z1uSFO2wNB90hzV__Puafwsk6HOXFrVimkuT0vC-v04Vap29FLh7vKxg5C3BuUE1zyH1LWS-CdY9SmNbR-IcSSAd93DmDrrLrByQq08IRm3_mgRhjfrfkpKknyeA4bUlmg5bXI5H5lb6Gk6IoS8yGjOS99CoN-s6itxOqle7kZ-YNfW9O6t-VQ2CuRLe2i46Tervxa1Xg6otGMB9Ph3gm-yLmaTAkons4MmWvSHt6k3oA9wmJc-GKpqN3pjI" alt="Fresh Juices" />
+            <div class="menu-card-overlay"></div>
+            <div class="menu-card-content">
+              <h4>Fresh Juices</h4>
+            </div>
+          </div>
+
+          <!-- Buffet Specials (span 2) -->
+          <div class="menu-card span-2">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQlfSTIUUpar4A1oUpW2knPbo_AGLHRZgot3LbwooJllYLz2KD1_40jpimiZBkJSc8OFgEXCccMSgXbWNOwHq-JYUt5ZlYUGD-gzFyUyPdp_biAC0UBxZVkkPfiguxCyRdM1ccQVB-dhIn6pVldNszEuBYuHL4vhRhmRytpbc-e9O7Bj6X8WvzasQxbWeIdanqRvUWliRYTN5M3K1x9G0m2qF5jgPgdTbNNdd5fOjqa4R4hGnClsQFxU9XeTLuFe2n6uWoJloRX3jc" alt="Buffet Specials" />
+            <div class="menu-card-overlay"></div>
+            <div class="menu-card-content">
+              <h4>Buffet Specials</h4>
+            </div>
+          </div>
+        </div>
+
+        <a href="https://order.tmbill.com/outlet/9439947669717" class="btn-full-menu">Discover Full Menu</a>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         WHY US
+    ============================================================ -->
+    <section class="why-section fade-in-section">
+      <div class="container" style="max-width:1280px;margin:0 auto;">
+        <div class="why-grid">
+          <div class="why-card">
+            <div class="why-icon" style="background:rgba(255,140,0,0.10);">
+              <span class="material-symbols-outlined icon-filled" style="color:#ff8c00;">bubble</span>
+            </div>
+            <h4>High Protein Focused</h4>
+            <p>Every meal at The Gym Diet Dwarka is optimized for muscle recovery and performance.</p>
+          </div>
+          <div class="why-card">
+            <div class="why-icon" style="background:rgba(76,227,70,0.10);">
+              <span class="material-symbols-outlined icon-filled" style="color:#4ce346;">nutrition</span>
+            </div>
+            <h4>Macro Balanced</h4>
+            <p>We track the protein, carbs, and fats so you don't have to. Real food, real results.</p>
+          </div>
+          <div class="why-card">
+            <div class="why-icon" style="background:rgba(255,140,0,0.10);">
+              <span class="material-symbols-outlined icon-filled" style="color:#ff8c00;">cyclone</span>
+            </div>
+            <h4>Prepared Fresh Daily</h4>
+            <p>No frozen meals. The Gym Diet Dwarka serves food prepared fresh within the FitLean Fitness facility.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         LOCATION
+    ============================================================ -->
+    <section class="location-section fade-in-section" id="location">
+      <div class="container" style="max-width:1280px;margin:0 auto;">
+        <div class="location-card">
+          <div class="location-info">
+            <div>
+              <p class="section-label">Find Us</p>
+              <h2 class="section-title" style="margin-bottom:0;">Visit The Gym Diet Dwarka</h2>
+            </div>
+
+            <div style="display:flex;flex-direction:column;gap:2rem;">
+              <div class="location-detail">
+                <span class="material-symbols-outlined" style="color:#ff8c00;">location_on</span>
+                <div>
+                  <h5>Address</h5>
+                  <p>Located Inside FitLean Fitness,<br />Sector 17, Dwarka, New Delhi 110075</p>
+                </div>
+              </div>
+              <div class="location-detail">
+                <span class="material-symbols-outlined" style="color:#4ce346;">phone_in_talk</span>
+                <div>
+                  <h5>Call Us</h5>
+                  <a href="tel:9560543931">9560543931</a>
+                </div>
+              </div>
+              <div class="location-detail">
+                <span class="material-symbols-outlined" style="color:#ff8c00;">schedule</span>
+                <div>
+                  <h5>Hours</h5>
+                  <p>Mon - Sun: 6:00 AM - 10:30 PM</p>
+                </div>
+              </div>
+            </div>
+
+            <a href="https://maps.google.com/?q=FitLean+Fitness+Sector+17+Dwarka+New+Delhi" target="_blank" rel="noopener noreferrer" class="btn-directions">
+              Get Directions
+            </a>
+          </div>
+
+          <div class="location-map">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14870.12257520432!2d77.01938444531267!3d28.607419429937405!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d05c6e14ef013%3A0x8deda25cdadb1275!2sFitlean%20Fitness!5e0!3m2!1sen!2sin!4v1782872281931!5m2!1sen!2sin"
+              allowfullscreen
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="FitLean Fitness Location">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="site-footer" id="contact">
+    <div class="container" style="max-width:1280px;margin:0 auto;">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div class="footer-brand-logo">
+            <div class="footer-logo-wrap">
+              <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwN894yItHk5NXbbg7xmQNG3ASCaK6Y3itGXIKFgtYU2fgze7eKeh4tAkvy54ZOADT3y-0SeZurlsIxzJIULhw2t5oN6T6ZWL3E1vkG9A35DltfQLDksm81bxew3Ash56bc36zvC_quNBprwJdHdWlMfv9Aom_znFReh1FlSkdsTkBGck1iUSwAIJ5CkFrMSuHBRsml405eAHnpy4spu1zFzbsS6mjy3i7LovDidq1rsYp-j8wxZAVPWkv4i1xQzF1eFEin81ewpKP" alt="Logo" />
+            </div>
+            <span class="footer-brand-name">GYM DIET DWARKA</span>
+          </div>
+          <p>Empowering the fitness community of Dwarka with scientifically backed nutrition and fresh, delicious meals.</p>
+        </div>
+
+        <nav class="footer-nav">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#about">About Us</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="footer-social">
+          <a href="#" class="social-btn" aria-label="Facebook">
+            <span class="material-symbols-outlined">face_nod</span>
+          </a>
+          <a href="#" class="social-btn" aria-label="Share">
+            <span class="material-symbols-outlined">share_reviews</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2024 The Gym Diet Dwarka. Eat Fit, Stay Fit.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FAB (mobile) -->
+  <button class="fab" aria-label="Order Now">
+    <span class="material-symbols-outlined">shopping_basket</span>
+  </button>
+
+  <script>
+    // Active nav
+    function setActiveNav(el) {
+      document.querySelectorAll('#siteNav a').forEach(function(a) {
+        a.classList.remove('active');
+      });
+      el.classList.add('active');
+    }
+
+    // Fade-in on scroll
+    var fadeEls = document.querySelectorAll('.fade-in-section');
+    var observer = new IntersectionObserver(function(entries) {
+      entries.forEach(function(entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    fadeEls.forEach(function(el) { observer.observe(el); });
+  </script>
+</body>
+</html>
